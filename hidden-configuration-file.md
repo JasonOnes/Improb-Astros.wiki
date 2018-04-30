@@ -1,0 +1,2 @@
+Certain data needs to be stored in a file named `hidden.py` in the top folder of the application (the directory with `manage.py`). In this file needs to be the omdb api key stored as a string under the name `om_key`. Also stored in this file is the application `SECRET_KEY` which is stored as another secret key. One way to generate a key for yourself is like this:
+`echo SECRET_KEY=$(python3.6 -c"import random; print(''.join(random.SystemRandom().choices('abcdefghijklmnopqrstuvwxyz0123456789', k=50)))") >> hidden.py` 
